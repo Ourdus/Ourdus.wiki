@@ -7,7 +7,7 @@
     "apiError": null
 }
 ```
-
+```json
 #### Fail
 {
     "success": false,
@@ -17,3 +17,4 @@
         "status": 500
     }
 }
+```
