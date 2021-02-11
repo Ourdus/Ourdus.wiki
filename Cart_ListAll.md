@@ -7,8 +7,18 @@
 ## Response
 #### SUCCESS 
 ```json
-{ "success": true,
+{ 
+"success": true,
 "response": [
+    {"cart_id": ,
+    "author_id": , 
+    "author_name": ,
+    "product_id": ,
+    "product_name": ,
+    "option_info": ,
+    "product_num":, 
+    "product_detail_price": 
+    }
     {"cart_id": ,
     "author_id": , 
     "author_name": ,
@@ -25,7 +35,7 @@
 #### FAIL 
 ```json
 {"success": false,
-"response": "errormessage",
-"apiError": code
+"response": "error message",
+"apiError": "~~~"
 }
 ```
