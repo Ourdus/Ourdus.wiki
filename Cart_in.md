@@ -1,7 +1,6 @@
 ## Request 
 ```json
-data:[
-    {
+data:[{
     "author_id": , 
     "author_name": ,
     "product_id": ,
