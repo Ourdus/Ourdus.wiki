@@ -8,7 +8,7 @@ data:[{
 #### Success
 ```json
 {  
-  "success":"true",    
+  "success":true,    
   "response": "delete success",  
 }
 ```
