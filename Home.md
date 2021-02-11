@@ -2,7 +2,7 @@
 
 |Function|URL|Method|
 |--------|---|------|
-|[회원가입](https://github.com/Ourdus/OurdusBE/blob/proto/integrated%234/Document/API%20document/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85.ipynb)|/api/user/join|POST|
+|[회원가입](join)|/api/user/join|POST|
 |[회원 로그인](https://github.com/Ourdus/OurdusBE/blob/proto/integrated%234/Document/API%20document/%ED%9A%8C%EC%9B%90%20%EB%A1%9C%EA%B7%B8%EC%9D%B8.ipynb)|/api/user/login|POST|
 |[회원 정보 수정](https://github.com/Ourdus/OurdusBE/blob/proto/integrated%234/Document/API%20document/%ED%9A%8C%EC%9B%90%EC%A0%95%EB%B3%B4%20%EC%88%98%EC%A0%95.ipynb)|/api/user/edit|POST|
 |[회원 탈퇴](https://github.com/Ourdus/OurdusBE/blob/proto/integrated%234/Document/API%20document/%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4.ipynb)|/api/user/delete|DELETE|
