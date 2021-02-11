@@ -1,6 +1,6 @@
 ## Request 
 ```json
-data:[{  
+Header:[{  
 "jwt-auth-token" : "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzI(지금 접속한 유저의 토큰)"  
 }]
 ```
