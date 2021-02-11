@@ -8,7 +8,9 @@ data:[{
 
 ## Response
 #### Success
+
 ```json
+Header { "jwt-auth-token":"eyJ0eXAiOiJKV1QiLCJhbGciOi~~"  }
 {
     "success": true,
     "response": {
