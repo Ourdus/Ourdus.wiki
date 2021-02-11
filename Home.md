@@ -3,21 +3,22 @@
 |Function|URL|Method|
 |--------|---|------|
 |[회원가입](join)|/api/user/join|POST|
-|[회원 로그인](https://github.com/Ourdus/OurdusBE/blob/proto/integrated%234/Document/API%20document/%ED%9A%8C%EC%9B%90%20%EB%A1%9C%EA%B7%B8%EC%9D%B8.ipynb)|/api/user/login|POST|
-|[회원 정보 수정](https://github.com/Ourdus/OurdusBE/blob/proto/integrated%234/Document/API%20document/%ED%9A%8C%EC%9B%90%EC%A0%95%EB%B3%B4%20%EC%88%98%EC%A0%95.ipynb)|/api/user/edit|POST|
-|[회원 탈퇴](https://github.com/Ourdus/OurdusBE/blob/proto/integrated%234/Document/API%20document/%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4.ipynb)|/api/user/delete|DELETE|
-|[회원 이메일 찾기](https://github.com/Ourdus/OurdusBE/blob/proto/integrated%234/Document/API%20document/%ED%9A%8C%EC%9B%90%20%EC%9D%B4%EB%A9%94%EC%9D%BC%EC%B0%BE%EA%B8%B0.ipynb)| /api/user/id-finding|POST|
-|[회원 비밀번호 찾기](https://github.com/Ourdus/OurdusBE/blob/proto/integrated%234/Document/API%20document/%ED%9A%8C%EC%9B%90%20%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8%20%EC%B0%BE%EA%B8%B0.ipynb)|/api/user/pw-finding|POST|
+|[회원 로그인](Login)|/api/user/login|POST|
+|[회원 정보 수정](User_edit)|/api/user/edit|POST|
+|[회원 탈퇴](User_delete)|/api/user/delete|DELETE|
+|[회원 이메일 찾기](User_findEmail)| /api/user/id-finding|POST|
+|[회원 비밀번호 찾기](User_findPw)|/api/user/pw-finding|POST|
 
 <br>
 
-### 📌 메인
+### 📌 작품
 
 |Function|URL|Method|
 |--------|---|------|
-|[작품 전체 리스트 가져오기](https://github.com/Ourdus/OurdusBE/blob/proto/integrated%234/Document/API%20document/%EC%9E%91%ED%92%88%20%EC%A0%95%EB%B3%B4%20%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0.ipynb)|/api/w/product?page={페이지넘버}&size={가져올작품갯수}|GET|
-|[특정 카테고리 작품 리스트 가져오기](https://github.com/Ourdus/OurdusBE/blob/proto/integrated%234/Document/API%20document/%ED%8A%B9%EC%A0%95%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%20%EC%9E%91%ED%92%88%EB%A6%AC%EC%8A%A4%ED%8A%B8%20%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0.ipynb)|/main/2|GET|---|
-|[메인 화면3](main3)|/main/3|GET|---|
+|[작품 전체 리스트 가져오기](Product_ListAll)|/api/w/product?page={페이지넘버}&size={가져올작품갯수}|GET|
+|[특정 카테고리 작품 리스트 가져오기](Product_ListAllByCategory)|api/w/category/{category_id}|GET|
+|[특정 작품 가져오기](Product_One)|api/w/product/{product_id}|GET|
+|[특정 작품 삭제](Product_DeleteOne)|api/w/product/{product_id}|DELETE|
 <br>
 
 ### 🏕 장소
