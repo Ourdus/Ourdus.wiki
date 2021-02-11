@@ -4,10 +4,16 @@
 |--------|---|------|
 |[회원가입](join)|/api/user/join|POST|
 |[회원 로그인](Login)|/api/user/login|POST|
+|[회원 정보 가져오기](User_info)|/api/user/info|GET|
 |[회원 정보 수정](User_edit)|/api/user/edit|POST|
 |[회원 탈퇴](User_delete)|/api/user/delete|DELETE|
 |[회원 이메일 찾기](User_findEmail)| /api/user/id-finding|POST|
 |[회원 비밀번호 찾기](User_findPw)|/api/user/pw-finding|POST|
+|[회원 주소정보 가져오기](User_addressInfo)|/api/user/address|GET|
+|[회원 주소정보 삭제](User_addressDelete)|/api/user/address/{address_id}|DELETE|
+|[회원 주소정보 추가(오류)](User_addressAdd)|/api/user/address|POST| 
+|[회원 주소정보 수정(오류)](User_addressEdit)|/api/user/address/{address_id}|POST| 
+
 
 <br>
 
@@ -16,11 +22,22 @@
 |Function|URL|Method|
 |--------|---|------|
 |[작품 전체 리스트 가져오기](Product_ListAll)|/api/w/product?page={페이지넘버}&size={가져올작품갯수}|GET|
-|[특정 카테고리 작품 리스트 가져오기](Product_ListAllByCategory)|api/w/category/{category_id}|GET|
-|[특정 작품 가져오기](Product_One)|api/w/product/{product_id}|GET|
-|[특정 작품 삭제](Product_DeleteOne)|api/w/product/{product_id}|DELETE|
+|[특정 카테고리 작품 리스트 가져오기](Product_ListAllByCategory)|/api/w/category/{category_id}|GET|
+|[특정 작품 가져오기](Product_One)|/api/w/product/{product_id}|GET|
+|[특정 작품 삭제](Product_delete)|/api/w/product/{product_id}|DELETE|
 <br>
 
+### 📌 주문 & 장바구니
+
+|Function|URL|Method|
+|--------|---|------|
+|[장바구니 조회](Cart_ListAll)|/api/w/cart|GET|
+|[장바구니 삭제(오류)](Cart_delete)|/api/w/cart/{cart_id}|DELETE|
+|[장바구니 담기(오류)](Cart_in)|/api/w/cart-in|POST|
+~ing
+<br>
+
+<!-- 
 ### 🏕 장소
 
 |Function|URL|Method|Leader|
@@ -50,3 +67,4 @@
 |[즐겨찾기 폴더 생성](createFavorite)|/mypage/favorite/create|POST|
 |[즐겨찾기 폴더 글 보기](getFavoriteList)|/mypage/favorite/{folder}|GET|
 |[즐겨찾기 폴더 글 보기 => 필터](getFavoriteList_Filter)|/mypage/favorite/{folder}/{emotion}|GET|
+-->
