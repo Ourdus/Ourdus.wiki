@@ -10,7 +10,7 @@
 ```json
 {  
 "success": true,  
-"response": "1111", #비밀번호  
+"response": "1111", 
 "apiError": null  
 }
 ```
@@ -19,7 +19,7 @@
 {  
 "response": null,  
 "apiError": {  
-    "message": ~~~,  
+    "message": "~~~",  
     "status": 500  
 }}
 ```
