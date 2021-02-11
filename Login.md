@@ -5,8 +5,8 @@ data:[{
 }]
 
 ## Response
-
-#### "success": true,
+#### Success{
+"success": true,  
 "response": {
 
      Header "jwt-auth-token" : "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzI"  
@@ -25,8 +25,8 @@ data:[{
     },  
     "status": true  
 },  
-"apiError": null  
-}
+"apiError": null  }
+
 #### Fail{
 "success": false,  
 "response": "null",  
