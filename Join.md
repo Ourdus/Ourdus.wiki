@@ -1,5 +1,5 @@
 ## Request 
-{{
+
 data:[
 {
    
@@ -11,7 +11,7 @@ data:[
 “point”:"0",  
  "writerFlag":"False"  #작가면 True 유저면 False    
 }]
-}
+
 ## Response
 #### Success{
 
