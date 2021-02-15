@@ -27,7 +27,8 @@
 |[특정 카테고리 작품 리스트 가져오기](Product_ListAllByCategory)|/api/w/category/{category_id}|GET|
 |[특정 작품 가져오기](Product_One)|/api/w/product/{product_id}|GET|
 |[특정 작품 삭제](Product_delete)|/api/w/product/{product_id}|DELETE|
-|[작품 댓글 작성](Comment_add)|/api/w/product/{product_id}/comment|POST|
+|[작품 댓글 추가](Comment_add)|/api/w/product/{product_id}/comment|POST|
+|[작품 댓글 가져오기](Comment_list)|/api/w/product/{product_id}/comment|GET|
 <br>
 
 ### 📌 주문 & 장바구니
