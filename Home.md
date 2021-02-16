@@ -21,8 +21,8 @@
 
 ### 📌 작품
 
-|Function|URL|Method|
-|--------|---|------|
+|Function|URL|Method|Token|
+|--------|---|------|-----|
 |[작품 전체 리스트 가져오기](Product_ListAll)|/api/w/product?page={페이지넘버}&size={가져올작품갯수}|GET|x|
 |[특정 카테고리 작품 리스트 가져오기](Product_ListAllByCategory)|/api/w/category/{category_id}|GET|x|
 |[특정 작품 가져오기](Product_One)|/api/w/product/{product_id}|GET|x|
@@ -34,8 +34,8 @@
 
 ### 📌 주문 & 장바구니
 
-|Function|URL|Method|
-|--------|---|------|
+|Function|URL|Method|Token|
+|--------|---|------|-----|
 |[장바구니 조회](Cart_ListAll)|/api/w/cart|GET|o|
 |[장바구니 삭제(오류)](Cart_delete)|/api/w/cart/{cart_id}|DELETE|o|
 |[장바구니 담기(오류)](Cart_in)|/api/w/cart-in|POST|o|
