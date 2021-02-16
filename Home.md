@@ -14,7 +14,7 @@
 |[회원 주소정보 가져오기](User_addressInfo)|/api/user/address|GET|o|
 |[회원 주소정보 삭제](User_addressDelete)|/api/user/address/{address_id}|DELETE|o|
 |[회원 주소정보 추가](User_addressAdd)|/api/user/address|POST|o| 
-|[회원 주소정보 수정(오류)](User_addressEdit)|/api/user/address/{address_id}|POST|o|
+|[회원 주소정보 수정](User_addressEdit)|/api/user/address/{address_id}|POST|o|
 
 
 <br>
