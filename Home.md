@@ -66,7 +66,7 @@
 |[프로모션 수정](Promotion_edit)|/api/w/promotion/{promotion_id}|POST|x|
 |[프로모션 삭제](Promotion_delete)|/api/w/promotion/new|DELETE|x|
 
-~ing
+
 <br>
 
 ### 📌 프로모션 별 작품
@@ -76,7 +76,6 @@
 |[프로모션 작품 추가](PromotionProduct_in)|/api/w/promotion/product/new|POST|x|
 |[프로모션 작품 삭제](PromotionProduct_delete)|/api/w/promotion/new|DELETE|x|
 
-~ing
 <br>
 
 <!-- 
