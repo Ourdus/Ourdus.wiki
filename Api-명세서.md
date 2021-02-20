@@ -32,6 +32,14 @@
 |[작품 나의 댓글 삭제](Comment_delete)|/api/w/product/{product_id}/comment/{user_id}|DELETE|o|
 <br>
 
+### 📌 작품옵션
+
+|Function|URL|Method|Token|
+|--------|---|------|-----|
+|[특정 작품 옵션 저장하기](saveOption)|/api/w/{product_id}/option/new|POST|x|
+|[특정 작품 옵션 가져오기](viewOptions)|/api/w/{product_id}/option|GET|x|
+<br>
+
 ### 📌 주문 & 장바구니
 
 |Function|URL|Method|Token|
