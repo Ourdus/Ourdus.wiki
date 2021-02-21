@@ -106,7 +106,7 @@
 |[오프라인 클래스 전체 조회](viewOfflineclassList)|/api/c|GET|x|
 |[특정 오프라인 클래스 가져오기](viewOfflineClass)|/api/c/{class_id}|GET|x|
 |[오프라인 클래스 추가](saveC)|/api/c/new|POST|o|
-|[오프라인 클래스 수정](modifyC)|/api/c/{class_id}/edit|o|
+|[오프라인 클래스 수정](modifyC)|/api/c/{class_id}/edit|POST|o|
 |[오프라인 클래스 삭제](deleteC)|/api/c/{class_id}/delete|POST|o|
 
 
