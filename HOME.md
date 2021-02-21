@@ -6,16 +6,17 @@
 |--------|---|------|-----|
 |[회원가입](join)|/api/user/join|POST|x|
 |[회원 로그인](Login)|/api/user/login|POST|x|
-|[회원 정보 가져오기](User_info)|/api/user/info|GET|o|
-|[회원 정보 수정](User_edit)|/api/user/edit|POST|o|
-|[회원 탈퇴](User_delete)|/api/user/delete|DELETE|o|
+|[회원 정보 가져오기](User_info)|/api/t/user/info|GET|o|
+|[회원 정보 수정](User_edit)|/api/t/user/edit|POST|o|
+|[회원 탈퇴](User_delete)|/api/user/t/delete|DELETE|o|
 |[회원 이메일 찾기](User_findEmail)| /api/user/id-finding|POST|x|
 |[회원 비밀번호 찾기](User_findPw)|/api/user/pw-finding|POST|x|
-|[회원 주소정보 가져오기](User_addressInfo)|/api/user/address|GET|o|
-|[회원 주소정보 삭제](User_addressDelete)|/api/user/address/{address_id}|DELETE|o|
-|[회원 주소정보 추가](User_addressAdd)|/api/user/address|POST|o| 
-|[회원 주소정보 수정](User_addressEdit)|/api/user/address/{address_id}|POST|o|
+|[회원 주소정보 가져오기](User_addressInfo)|/api/t/user/address|GET|o|
+|[회원 주소정보 수정](User_addressEdit)|/api/t/user/address/{address_id}|POST|o|
 
+<!--
+|[회원 주소정보 삭제](User_addressDelete)|/api/t/user/address/{address_id}|DELETE|o|
+|[회원 주소정보 추가](User_addressAdd)|/api/t/user/address|POST|o| -->
 
 <br>
 
@@ -26,10 +27,10 @@
 |[작품 전체 리스트 가져오기](Product_ListAll)|/api/w/product?page={페이지넘버}&size={가져올작품갯수}|GET|x|
 |[특정 카테고리 작품 리스트 가져오기](Product_ListAllByCategory)|/api/w/category/{category_id}|GET|x|
 |[특정 작품 가져오기](Product_One)|/api/w/product/{product_id}|GET|x|
-|[특정 작품 삭제](Product_delete)|/api/w/product/{product_id}|DELETE|o|
-|[작품 댓글 추가](Comment_add)|/api/w/product/{product_id}/comment|POST|o|
+|[특정 작품 삭제](Product_delete)|/api/t/w/product/{product_id}|DELETE|o|
+|[작품 댓글 추가](Comment_add)|/api/t/w/product/{product_id}/comment|POST|o|
 |[작품 댓글 보기](Comment_list)|/api/w/product/{product_id}/comment|GET|x|
-|[작품 나의 댓글 삭제](Comment_delete)|/api/w/product/{product_id}/comment/{user_id}|DELETE|o|
+|[작품 나의 댓글 삭제](Comment_delete)|/api/t/w/product/{product_id}/comment/{user_id}|DELETE|o|
 <br>
 
 ### 📌 작품옵션
@@ -44,9 +45,9 @@
 
 |Function|URL|Method|Token|
 |--------|---|------|-----|
-|[장바구니 조회](Cart_ListAll)|/api/w/cart|GET|o|
-|[장바구니 삭제(오류)](Cart_delete)|/api/w/cart/{cart_id}|DELETE|o|
-|[장바구니 담기(오류)](Cart_in)|/api/w/cart-in|POST|o|
+|[장바구니 조회](Cart_ListAll)|/api/t/w/cart|GET|o|
+|[장바구니 삭제(오류)](Cart_delete)|/api/t/w/cart/{cart_id}|DELETE|o|
+|[장바구니 담기(오류)](Cart_in)|/api/t/w/cart-in|POST|o|
 ~ing
 <br>
 
@@ -92,9 +93,9 @@
 |--------|---|------|-----|
 |[온라인 클래스 전체 조회](viewAllOC)|/api/oc|GET|x|
 |[특정 온라인 클래스 가져오기](viewOneOC)|/api/oc/{class_id}|GET|x|
-|[온라인 클래스 추가](saveOC)|/api/oc/new|POST|o|
-|[온라인 클래스 수정](modifyOC)|/api/oc/{class_id}/edit|POST|o|
-|[온라인 클래스 삭제](deleteOC)|/api/oc/{class_id}/delete|POST|o|
+|[온라인 클래스 추가](saveOC)|/api/t/oc/new|POST|o|
+|[온라인 클래스 수정](modifyOC)|/api/t/oc/{class_id}/edit|POST|o|
+|[온라인 클래스 삭제](deleteOC)|/api/t/oc/{class_id}/delete|POST|o|
 
 
 <br>
@@ -106,8 +107,8 @@
 |[오프라인 클래스 전체 조회](viewOfflineclassList)|/api/c|GET|x|
 |[특정 오프라인 클래스 가져오기](viewOfflineClass)|/api/c/{class_id}|GET|x|
 |[오프라인 클래스 추가](saveC)|/api/c/new|POST|o|
-|[오프라인 클래스 수정](modifyC)|/api/c/{class_id}/edit|POST|o|
-|[오프라인 클래스 삭제](deleteC)|/api/c/{class_id}/delete|POST|o|
+|[오프라인 클래스 수정](modifyC)|/api/t/c/{class_id}/edit|POST|o|
+|[오프라인 클래스 삭제](deleteC)|/api/t/c/{class_id}/delete|POST|o|
 
 
 <br>
