@@ -6,12 +6,12 @@
 |--------|---|------|-----|
 |[회원가입](join)|/api/user/join|POST|x|
 |[회원 로그인](Login)|/api/user/login|POST|x|
-|[회원 정보 가져오기](User_info)|/api/t/user/info|GET|o|
+|[회원 정보 조회](User_info)|/api/t/user/info|GET|o|
 |[회원 정보 수정](User_edit)|/api/t/user/edit|POST|o|
 |[회원 탈퇴](User_delete)|/api/t/user/delete|DELETE|o|
 |[회원 이메일 찾기](User_findEmail)| /api/user/id-finding|POST|x|
 |[회원 비밀번호 찾기](User_findPw)|/api/user/pw-finding|POST|x|
-|[회원 주소정보 가져오기](User_addressInfo)|/api/t/user/address|GET|o|
+|[회원 주소정보 조회](User_addressInfo)|/api/t/user/address|GET|o|
 |[회원 주소정보 수정](User_addressEdit)|/api/t/user/address/{address_id}|POST|o|
 
 <!--
@@ -24,9 +24,9 @@
 
 |Function|URL|Method|Token|
 |--------|---|------|-----|
-|[작품 전체 리스트 가져오기](Product_ListAll)|/api/w/product?page={페이지넘버}&size={가져올작품갯수}|GET|x|
-|[특정 카테고리 작품 리스트 가져오기](Product_ListAllByCategory)|/api/w/category/{category_id}|GET|x|
-|[특정 작품 가져오기](Product_One)|/api/w/product/{product_id}|GET|x|
+|[작품 전체 리스트 조회](Product_ListAll)|/api/w/product?page={페이지넘버}&size={가져올작품갯수}|GET|x|
+|[특정 카테고리 작품 리스트 조회](Product_ListAllByCategory)|/api/w/category/{category_id}|GET|x|
+|[특정 작품 조회](Product_One)|/api/w/product/{product_id}|GET|x|
 |[특정 작품 삭제](Product_delete)|/api/t/w/product/{product_id}|DELETE|o|
 |[작품 댓글 추가](Comment_add)|/api/t/w/product/{product_id}/comment|POST|o|
 |[작품 댓글 보기](Comment_list)|/api/w/product/{product_id}/comment|GET|x|
@@ -41,14 +41,25 @@
 |[특정 작품 옵션 가져오기](viewOptions)|/api/w/{product_id}/option|GET|x|
 <br>
 
-### 📌 주문 & 장바구니
+### 📌 장바구니
 
 |Function|URL|Method|Token|
 |--------|---|------|-----|
-|[장바구니 조회](Cart_ListAll)|/api/t/w/cart|GET|o|
-|[장바구니 삭제(오류)](Cart_delete)|/api/t/w/cart/{cart_id}|DELETE|o|
-|[장바구니 담기(오류)](Cart_in)|/api/t/w/cart-in|POST|o|
-~ing
+|[장바구니 리스트 조회](Cart_ListAll)|/api/t/w/cart|GET|o|
+|[장바구니 삭제](Cart_delete)|/api/t/w/cart/{cart_id}|DELETE|o|
+|[장바구니 담기](Cart_in)|/api/t/w/cart-in|POST|o|
+
+<br>
+
+### 📌 주문
+
+|Function|URL|Method|Token|
+|--------|---|------|-----|
+|[주문자 정보 조회](paymentUserInfo)|/api/t/w/payment|GET|o|
+|[주문 결제하기](order)|/api/t/w/cart/{cart_id}|POST|o|
+|[주문 리스트 조회](viewOrderList)|/api/t/w/me/order/payment|GET|o|
+|[세부 주문 조회](viewOrderDetail)|/api/t/w/me/order/payment/detail/{order_id}|GET|o|
+
 <br>
 
 ### 📌 리뷰
