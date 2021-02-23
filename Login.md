@@ -46,7 +46,7 @@ Header { "jwt-auth-token":"eyJ0eXAiOiJKV1QiLCJhbGciOi~~"  }
         ]
        },
        "status": true
-      }
+      },
     "apiError": null
 }
 ```
