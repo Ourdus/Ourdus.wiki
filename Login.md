@@ -43,11 +43,10 @@ Header { "jwt-auth-token":"eyJ0eXAiOiJKV1QiLCJhbGciOi~~"  }
                    "addressMain": "주소22",
                    "addressSub": "세부주소221"
                }
-           },
         ]
        },
        "status": true
-       }
+      }
     "apiError": null
 }
 ```
