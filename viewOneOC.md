@@ -17,7 +17,7 @@
         "rate": 0,
         "authorId": 1,
         "categoryId": 1,
-"commentList": [
+        "commentList": [
             {
                 "id": 1,
                 "content": "첫번째 온라인클래스 댓글1",
