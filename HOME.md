@@ -107,6 +107,8 @@
 |[온라인 클래스 추가](saveOC)|/api/t/oc/new|POST|o|
 |[온라인 클래스 수정](modifyOC)|/api/t/oc/{class_id}/edit|POST|o|
 |[온라인 클래스 삭제](deleteOC)|/api/t/oc/{class_id}/delete|POST|o|
+|[온라인 클래스 댓글 삭제](Comment_delete)|/api/t/oc/comment/{comment_id}|POST|o|
+
 
 
 <br>
@@ -120,6 +122,8 @@
 |[오프라인 클래스 추가](saveC)|/api/t/c/new|POST|o|
 |[오프라인 클래스 수정](modifyC)|/api/t/c/{class_id}/edit|POST|o|
 |[오프라인 클래스 삭제](deleteC)|/api/t/c/{class_id}/delete|POST|o|
+|[오프라인 클래스 댓글 삭제](Comment_delete)|/api/t/c/comment/{comment_id}|POST|o|
+
 
 
 <br>
