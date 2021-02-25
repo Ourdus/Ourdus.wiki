@@ -56,7 +56,7 @@
 |Function|URL|Method|Token|
 |--------|---|------|-----|
 |[주문자 정보 조회](paymentUserInfo)|/api/t/w/payment|GET|o|
-|[주문 결제하기](order)|/api/t/w/cart/{cart_id}|POST|o|
+|[주문 결제하기](order)|/api/t/w/payment/order|POST|o|
 |[주문 리스트 조회](viewOrderList)|/api/t/w/me/order/payment|GET|o|
 |[세부 주문 조회](viewOrderDetail)|/api/t/w/me/order/payment/detail/{order_id}|GET|o|
 
