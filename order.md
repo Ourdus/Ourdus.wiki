@@ -3,7 +3,7 @@
 Header:[{  
 "jwt-auth-token" : "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzI(지금 접속한 유저의 토큰)"  
 }],
-data: {
+data: 
   {
     "orderForms":[{
         "productId": 1,
@@ -27,7 +27,7 @@ data: {
     },
     "orderPrice": 50000,
     "orderAccount": "결제정보"
-}
+
 }
 ```
 
