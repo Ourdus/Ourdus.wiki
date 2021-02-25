@@ -36,6 +36,24 @@
                 "content": "첫번째 온라인클래스 댓글3",
                 "userName": "test2"
             }
+        ],
+        "reviewList": [
+            {
+                "id": 1,
+                "content": "쓸만해요",
+                "date": "2021-02-25T14:28:25.845846",
+                "classId": 1,
+                "userId": 1,
+                "userName": "test0"
+            },
+            {
+                "id": 3,
+                "content": "별로야",
+                "date": "2021-02-25T14:28:25.845846",
+                "classId": 1,
+                "userId": 2,
+                "userName": "test1"
+            }
         ]
     },
     "apiError": null
