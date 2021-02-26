@@ -24,6 +24,7 @@
 |Function|URL|Method|Token|
 |--------|---|------|-----|
 |[작품 전체 리스트 조회](Product_ListAll)|/api/w/product?page={페이지넘버}&size={가져올작품갯수}|GET|x|
+|[카테고리 리스트 조회](viewCategoryList)|/api/w/category/|GET|x|
 |[특정 카테고리 작품 리스트 조회](Product_ListAllByCategory)|/api/w/category/{category_id}|GET|x|
 |[특정 작품 조회](Product_One)|/api/w/product/{product_id}|GET|x|
 |[특정 작품 삭제](Product_delete)|/api/t/w/product/{product_id}|DELETE|o|
