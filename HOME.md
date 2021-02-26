@@ -31,6 +31,10 @@
 |[작품 댓글 추가](Comment_add)|/api/t/w/product/{product_id}/comment|POST|o|
 |[작품 댓글 보기](Comment_list)|/api/w/product/{product_id}/comment|GET|x|
 |[작품 나의 댓글 삭제](Comment_delete)|/api/t/w/product/{product_id}/comment/{user_id}|DELETE|o|
+|[작품 별점순 조회](viewRateProductList)|/api/t/w/product/rate|POST|x|
+|[작품 가격순 조회](viewPriceProductList)|/api/t/w/product/price|POST|x|
+|[작품 조회수순 조회](viewHitProductList)|/api/t/w/product/hit|POST|x|
+|[작품 구매수순 조회](viewPurchaseProductList)|/api/t/w/product/purchase|POST|x|
 <br>
 
 ### 📌 작품옵션
