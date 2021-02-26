@@ -1,7 +1,6 @@
 # Api 명세서
 
-### 👯‍♀️ 유저  :chart:
-
+### 👯‍♀️ 유저  
 |Function|URL|Method|Token|
 |--------|---|------|-----|
 |[회원가입](join)|/api/user/join|POST|x|
