@@ -72,9 +72,9 @@
 |[리뷰 전체리스트 가져오기](viewReviewList)|/api/w/product/review?page={페이지넘버}&size={가져올작품갯수}|GET|x|
 |[특정 작품 리뷰 리스트 가져오기](viewProductReviewList)|/api/w/product/{product_id}/review?page={페이지넘버}&size={가져올작품갯수}|GET|x|
 |[특정 리뷰 가져오기](viewReview)|/api/w/review/{review_id}|GET|x|
-|[리뷰 추가](writeReview)|/api/w/review/new|POST|o(일단x)|
-|[리뷰 수정](editReview)|/api/w/review/{review_id}/edit|POST|o(일단x)|
-|[리뷰 삭제](deleteReview)|/api/w/review/{review_id}/delete|POST|o(일단x)|
+|[리뷰 추가](writeReview)|/api/w/review/new|POST|o|
+|[리뷰 수정](editReview)|/api/w/review/{review_id}/edit|POST|o|
+|[리뷰 삭제](deleteReview)|/api/w/review/{review_id}/delete|POST|o|
 <br>
 
 
