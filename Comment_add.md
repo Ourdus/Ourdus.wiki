@@ -12,13 +12,9 @@ data:[{
 #### Success
 ```json
 {
-    "success": true,
-    "response": {
-        "id": 1,
-        "content": "great",
-        "userName": "test0"
-    },
-    "apiError": null
+  "success": true,
+  "response": "오프라인 클래스 주문 성공",
+  "apiError": null
 }
 ```
 #### Fail
