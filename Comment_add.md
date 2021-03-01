@@ -1,11 +1,10 @@
 ## Request 
 ```json
-Header:[{  
-"jwt-auth-token" : "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzI(지금 접속한 유저의 토큰)"  
-}]
-data:[{
-"content":"this product is fantastic~~"
-}]
+{
+  "bookingId": 3,
+  "classId": 3,
+  "userId": 9
+}
 ```
 
 ## Response
