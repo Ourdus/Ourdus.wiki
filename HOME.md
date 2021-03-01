@@ -143,7 +143,7 @@
 |Function|URL|Method|Token|
 |--------|---|------|-----|
 |[오프라인 클래스 예약 전체 조회](viewReservationList)|/api/c/reservation|POST|x|
-|[오프라인 클래스 주문 전체 조회](viewOrderList)|/api/t/c/order|GET|o|
+|[오프라인 클래스 주문 전체 조회](viewOCOrderList)|/api/t/c/order|GET|o|
 |[오프라인 클래스 사용자 주문내역 조회](viewUserOrder)|/api/t/c/order/{user_id}|GET|o|
 |[오프라인 클래스 사용자 주문 추가](saveOrder)|/api/t/c/order/new|POST|o|
 |[오프라인 클래스 사용자 주문내역 삭제](deleteOrder)|/api/t/c/order/{user_id}/delete|POST|o|
