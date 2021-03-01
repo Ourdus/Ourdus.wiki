@@ -86,8 +86,8 @@
 |[프로모션 조회](viewPromotionList)|/api/w/promotion|GET|x|
 |[프로모션 별 작품 조회](viewPromotion)|/api/w/promotion/{promotion_id}|GET|x|
 |[프로모션 추가](Promotion_in)|/api/w/promotion/new|POST|x|
-|[프로모션 수정](Promotion_edit)|/api/w/promotion/{promotion_id}|POST|x|
-|[프로모션 삭제](Promotion_delete)|/api/w/promotion/new|DELETE|x|
+|[프로모션 수정](Promotion_edit)|/api/w/promotion/{promotion_id}/edit|POST|x|
+|[프로모션 삭제](Promotion_delete)|/api/w/promotion/{promotion_id}/delete|DELETE|x|
 
 
 <br>
@@ -97,7 +97,7 @@
 |Function|URL|Method|Token|
 |--------|---|------|-----|
 |[프로모션 작품 추가](PromotionProduct_in)|/api/w/promotion/product/new|POST|x|
-|[프로모션 작품 삭제](PromotionProduct_delete)|/api/w/promotion/new|DELETE|x|
+|[프로모션 작품 삭제](PromotionProduct_delete)|/api/w/promotion/{product_id}/delete|DELETE|x|
 
 <br>
 
