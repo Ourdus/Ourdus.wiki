@@ -129,6 +129,8 @@
 |[오프라인 클래스 삭제](deleteC)|/api/t/c/{class_id}/delete|POST|o|
 |[오프라인 클래스 댓글 추가](Comment_add)|/api/t/c/{class_id}/comment|POST|o|
 |[오프라인 클래스 댓글 삭제](Comment_delete)|/api/t/c/comment/{comment_id}|DELETE|o|
+|[오프라인 클래스 큰&작은 카테고리 조회](viewCategoryList)|/api/c/category|GET|x|
+|[오프라인 클래스 작은 카테고리와 해당 클래스 조회](viewCategoryOCList)|/api/c/small/{category_id}|GET|x|
 
 
 
