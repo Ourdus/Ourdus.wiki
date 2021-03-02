@@ -131,7 +131,7 @@
 |[오프라인 클래스 댓글 삭제](Comment_delete)|/api/t/c/comment/{comment_id}|DELETE|o|
 |[오프라인 클래스 큰&작은 카테고리 조회](viewCategoryOCList)|/api/c/category|GET|x|
 |[오프라인 클래스 작은 카테고리와 해당 클래스 조회](viewSmallCategoryOCList)|/api/c/small/{category_id}|GET|x|
-
+|[오프라인 클래스 지역별 해당 클래스 조회](viewRegionalOfflineClass)|/api/c/region/{region_id}|GET|x|
 
 
 <br>
